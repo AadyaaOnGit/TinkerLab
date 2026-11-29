@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag is required for media queries to work on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbiosis Institute of Technology, Nagpur</title>
+
+    <style>
+        /* 1. Background Colour, Font Styles & Page Orientation */
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #b71c1c; /* Symbiosis Maroon/Red theme */
+            color: white;
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 16px;
+        }
+
+        /* 2. Clickable Links (Navigation Bar) */
+        nav {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 18px;
+            font-weight: bold;
+            font-size: 15px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #b71c1c;
+            border-radius: 4px;
+        }
+
+        /* Main Container for Website Orientation (Centered layout) */
+        .container {
+            max-width: 900px;
+            margin: 25px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #b71c1c;
+            border-bottom: 2px solid #eeeeee;
+            padding-bottom: 6px;
+            margin-top: 30px;
+        }
+
+        /* 3. Image Styling */
+        .campus-img {
+            width: 100%;
+            max-height: 320px;
+            object-fit: cover;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* Contact Links */
+        .contact-link {
+            color: #b71c1c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            font-size: 14px;
+        }
+
+        /* 4. Media Query for Mobile & Tablet Orientation */
+        @media screen and (max-width: 600px) {
+            nav {
+                flex-direction: column; /* Stacks links vertically on small screens */
+                align-items: center;
+            }
+
+            nav a {
+                width: 90%;
+                text-align: center;
+                padding: 8px;
+            }
+
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Symbiosis Institute of Technology, Nagpur</h1>
+        <p><b>Enlightening the bright minds</b></p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#fees">Fees</a>
+        <a href="My Portfolio.html">Portfolio</a>
+        <a href="#about">About Us</a>
+        <a href="Registration form.html">Register</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="container">
+
+        <!-- Home -->
+        <h2 id="home">Welcome to Symbiosis Institute of Technology, Nagpur</h2>
+        
+        <!-- Campus Image (Replace src with your local image file like "campus.jpg") -->
+        <img src="https://www.sibmnagpur.edu.in/wp-content/uploads/2026/01/Building.jpg" 
+             alt="SIT Nagpur Campus" class="campus-img">
+
+        <p>
+            Symbiosis Institute of Technology, Nagpur is a place where students can learn,
+            develop new skills and prepare themselves for a successful future. We focus on
+            holistic development of the child, so that they grow in all walks of life.
+        </p>
+
+        <!-- Courses -->
+        <h2 id="courses">Our Courses</h2>
+        <ol>
+            <li>Web Development</li>
+            <li>Artificial Intelligence</li>
+            <li>Digital Marketing</li>
+            <li>Business Management</li>
+            <li>Cyber Security</li>
+        </ol>
+
+        <!-- Faculty -->
+        <h2 id="faculty">Our Faculty</h2>
+        <p><b>Ms. Ajay Rautkar</b> - Web Development</p>
+        <p><b>Mr. Rohit Joshi</b> - Artificial Intelligence</p>
+        <p><b>Ms. Tamanna Patil</b> - Digital Marketing</p>
+        <p><b>Mrs. Anjali Agarwal</b> - Business Management</p>
+        <p><b>Mr. Sudheer Mishra</b> - Cyber Security</p>
+
+        <!-- Fees -->
+        <h2 id="fees">Fees Structure</h2>
+        <table>
+            <tr>
+                <th>Course</th>
+                <th>Duration</th>
+                <th>Fees</th>
+            </tr>
+            <tr>
+                <td>Web Development</td>
+                <td>1 Year</td>
+                <td>₹50,000</td>
+            </tr>
+            <tr>
+                <td>Artificial Intelligence</td>
+                <td>2 Years</td>
+                <td>₹90,000</td>
+            </tr>
+            <tr>
+                <td>Digital Marketing</td>
+                <td>1 Year</td>
+                <td>₹40,000</td>
+            </tr>
+            <tr>
+                <td>Business Management</td>
+                <td>2 Years</td>
+                <td>₹75,000</td>
+            </tr>
+            <tr>
+                <td>Cyber Security</td>
+                <td>4 Years</td>
+                <td>₹4,75,000</td>
+            </tr>
+        </table>
+
+        <!-- About Academy -->
+        <h2 id="about">About Us</h2>
+        <p>
+            Symbiosis Institute of Technology provides students with practical knowledge,
+            experienced teachers and a friendly learning environment. We promote skill based learning,
+            and develop leadership skills in our students. Our aim is to help students achieve their educational and career goals.
+        </p>
+
+        <!-- Contact -->
+        <h2 id="contact">Contact Us</h2>
+        <p>
+            Email:
+            <a class="contact-link" href="mailto:aadyaa.anand.batch2026@sitnagpur.siu.edu.in">
+                aadyaa.anand.batch2026@sitnagpur.siu.edu.in
+            </a>
+        </p>
+        <p>
+            Phone:
+            <a class="contact-link" href="tel:9584711060">9584711060</a>
+        </p>
+        <p>
+            Address: Nagpur, Maharashtra
+        </p>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p><b>© 2026 Symbiosis Institute of Technology, Nagpur</b></p>
+        <p>Thank you for visiting our website!</p>
+    </footer>
+
+</body>
+</html>
